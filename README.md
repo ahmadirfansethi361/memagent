@@ -80,11 +80,11 @@ mem.add("My name is Priya and I live in Leeds.", user_id="priya")
 mem.add("I've relocated to Bristol for a fresh start.", user_id="priya")
 
 hits = mem.search("Where do I live?", user_id="priya")
-answer_from(hits, "Where do I live?")          # 'Bristol'
-mem.history("lives_in", user_id="priya")       # Leeds (inactive) -> Bristol (active)
+answer_from(hits, "Where do I live?")  # 'Bristol'
+mem.history("lives_in", user_id="priya")  # Leeds (inactive) -> Bristol (active)
 
 system_prompt = mem.context("plan my weekend", user_id="priya")
-mem.consolidate("priya")                       # run nightly
+mem.consolidate("priya")  # run nightly
 ```
 
 LLM extraction for open-ended phrasing (any OpenAI-compatible endpoint, falls back to rules on error):
